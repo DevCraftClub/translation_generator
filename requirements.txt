@@ -1,6 +1,6 @@
 numpy==2.5.5
 pytz==2026.6
-PyYAML==6.0.3
+PyYAML==6.0.4
 setuptools==84.2.1
 wheel==0.48.0
 xmltodict==1.0.4
